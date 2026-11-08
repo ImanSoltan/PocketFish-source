@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { fenAt, newLine, restoreLine, type Line } from './chess/game';
 import { START_FEN, parseFen, type Color } from './chess/position';

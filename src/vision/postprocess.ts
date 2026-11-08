@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Turn per-square class probabilities into a chess position: enforce basic
 // chess constraints and guess whether the diagram is printed from Black's side.
 import { rotate180, type Board, type PieceChar } from '../chess/position';

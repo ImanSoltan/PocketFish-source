@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Parsing of UCI "info" lines (pure functions, unit tested).
 
 export interface EngineLine {

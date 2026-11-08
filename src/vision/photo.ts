@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Decoding photos (EXIF orientation applied by the browser), downscaling for
 // processing and 90 degree rotation.
 import { applyH, homography, invert3 } from './geometry';

@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Web Worker running the recognition models off the UI thread.
 import type { Pt } from './geometry';
 import type { Gray } from './imageops';

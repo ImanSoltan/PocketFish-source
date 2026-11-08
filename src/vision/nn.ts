@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Minimal CNN inference (no dependencies) for the models exported by
 // ml/models.py: conv (BN folded, optional ReLU), nearest x2 upsampling,
 // channel concat, global average pooling and broadcast add. Tensors are

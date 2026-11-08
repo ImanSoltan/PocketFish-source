@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // 2D projective geometry helpers. Coordinates use the pixel-corner convention:
 // pixel (i, j) covers [i, i+1) x [j, j+1).
 

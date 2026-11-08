@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Solve mode: how good was the user's move compared with the engine's best move?
 // Pure functions (unit tested).
 import type { Color } from '../chess/position';

@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Move handling on top of chess.js: a "line" is the analysed position (root)
 // plus the moves the user played from it, with a cursor for back / forward.
 import { Chess } from 'chess.js';

@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Interactive SVG chess board: tap-tap or drag moves, promotion picker, engine
 // arrows, highlights and an edit mode (tap to place, drag to move / remove).
 import { useRef, useState, type JSX, type PointerEvent as ReactPointerEvent } from 'react';

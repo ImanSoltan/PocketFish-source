@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 import { useEffect, useMemo, useState } from 'react';
 import { ChessBoard, THEMES, type Arrow } from '../board/Board';
 import { applyUci, fenAt, legalMoves, moveNumberPrefix, newLine, play, pvToSan, status, type Line } from '../chess/game';

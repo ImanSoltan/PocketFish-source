@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Board setups, FEN conversion and validation (independent of chess.js so it
 // also works for the illegal / incomplete positions that come out of a scan).
 import { t } from '../i18n';

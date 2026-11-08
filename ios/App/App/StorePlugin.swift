@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Tips (in-app purchases) with Apple's StoreKit 2. A small plugin of our own instead of a third-party SDK,
 // so only Apple sees a purchase, and no server: StoreKit checks each transaction on the device.
 import Capacitor

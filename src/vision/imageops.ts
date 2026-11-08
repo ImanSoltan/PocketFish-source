@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Grayscale image operations matching the OpenCV calls used to generate the
 // training data (ml/synth.py): area resize, bilinear perspective warp,
 // letterboxing and per-image standardisation.

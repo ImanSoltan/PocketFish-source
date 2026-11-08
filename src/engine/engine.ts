@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Stockfish (WASM, running in a Web Worker on the device) behind a small
 // promise / callback API. Only one search runs at a time; asking for a new
 // position stops the current search first.

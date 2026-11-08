@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 import { useEffect, useRef, useState, type JSX, type PointerEvent as ReactPointerEvent } from 'react';
 import { forcedTurn, possibleCastling, type Setup } from '../chess/position';
 import { applyH, homography, type Pt } from '../vision/geometry';

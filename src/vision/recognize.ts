@@ -1,3 +1,6 @@
+// PocketFish. Copyright (C) 2026 Iman Soltanzadeh.
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Board localisation (BoardNet) and square classification (SquareNet).
 import { applyH, homography, invert3, isConvexQuad, multiply3, quadArea, quadSize, scale3, type Pt } from './geometry';
 import { downscale, letterbox, mean, standardize, warp, type Gray } from './imageops';
