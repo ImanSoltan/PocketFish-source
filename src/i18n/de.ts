@@ -219,6 +219,7 @@ export const de: Messages = {
   'scan.rotate': 'Foto drehen',
   'scan.recognize': 'Erkennen',
   'scan.photoAlt': 'Zu scannendes Foto',
+  'scan.cameraDenied': '{app} darf die Kamera nicht verwenden. Erlaube sie in den Systemeinstellungen unter {app} oder wähle stattdessen ein Foto.',
   'scan.noModels': 'Dieser Build hat keine Erkennungsmodelle: Sie gehören nicht zum öffentlichen Quellcode. Alles andere funktioniert; zum Scannen nutze {app} aus dem App Store.',
 
   'editor.pieces': 'Figuren',

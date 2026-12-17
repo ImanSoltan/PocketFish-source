@@ -227,6 +227,7 @@ export const en = {
   'scan.rotate': 'Rotate photo',
   'scan.recognize': 'Recognize',
   'scan.photoAlt': 'Photo to scan',
+  'scan.cameraDenied': "{app} isn't allowed to use the camera. Turn it on in the system Settings under {app}, or choose a photo instead.",
   'scan.noModels': "This build has no recognition models: they aren't part of the public source code. Everything else works; to scan diagrams, use {app} from the App Store.",
 
   // board editor and scan review

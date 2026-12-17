@@ -84,8 +84,15 @@ export async function resultFeedback(success: boolean) {
   }
 }
 
-/** Pick a photo: native camera / library sheet in the app, file input on the web. */
-export async function pickPhotoNative(source: 'camera' | 'photos'): Promise<Blob | null> {
+/** The camera plugin's error when the camera (or the photos) are refused, as opposed to a cancelled picker. */
+export const isAccessDenied = (e: unknown) =>
+  /denied/i.test(e instanceof Error ? e.message : String((e as { message?: unknown } | null)?.message ?? e));
+
+/**
+ * Pick a photo: native camera / library sheet in the app, file input on the web. Null when the user
+ * cancelled, 'denied' when the system doesn't let the app use the camera.
+ */
+export async function pickPhotoNative(source: 'camera' | 'photos'): Promise<Blob | null | 'denied'> {
   const { Camera, CameraResultType, CameraSource } = await import('@capacitor/camera');
   try {
     const photo = await Camera.getPhoto({
@@ -97,8 +104,8 @@ export async function pickPhotoNative(source: 'camera' | 'photos'): Promise<Blob
     });
     if (!photo.webPath) return null;
     return await (await fetch(photo.webPath)).blob();
-  } catch {
-    return null; // cancelled
+  } catch (e) {
+    return isAccessDenied(e) ? 'denied' : null; // otherwise cancelled
   }
 }
 

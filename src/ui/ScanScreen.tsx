@@ -34,6 +34,7 @@ export function ScanScreen({ settings, onResult, toast, initialBlob, resume }: P
   const [found, setFound] = useState(true);
   /** a build from the public source code, which has no recognition models */
   const [noModels, setNoModels] = useState(false);
+  const [denied, setDenied] = useState(false);
   const camInput = useRef<HTMLInputElement>(null);
   const libInput = useRef<HTMLInputElement>(null);
 
@@ -94,8 +95,12 @@ export function ScanScreen({ settings, onResult, toast, initialBlob, resume }: P
     // On iOS the file input's system photo picker hands over only the chosen photo, without asking for
     // access to the photo library (the camera plugin's picker asks for it first).
     const native = isNative() && !(source === 'photos' && isIOS());
-    if (native) handleBlob(await pickPhotoNative(source));
-    else (source === 'camera' ? camInput : libInput).current?.click();
+    if (native) {
+      // a refused camera opens nothing: say so, instead of a button that seems dead
+      const picked = await pickPhotoNative(source);
+      setDenied(picked === 'denied');
+      if (picked !== 'denied') handleBlob(picked);
+    } else (source === 'camera' ? camInput : libInput).current?.click();
   };
 
   // a screenshot or picture copied in another app
@@ -195,6 +200,11 @@ export function ScanScreen({ settings, onResult, toast, initialBlob, resume }: P
             <IconClipboard /> {t('scan.paste')}
           </button>
         </div>
+        {denied && (
+          <div className="card hint-card" role="alert" data-testid="camera-denied">
+            {t('scan.cameraDenied', { app: APP_NAME })}
+          </div>
+        )}
         {phase === 'loading' && <div className="muted center">{t('scan.opening')}</div>}
         <p className="privacy-note" data-testid="privacy-note">
           <IconLock size={15} /> {t('scan.privacy')}

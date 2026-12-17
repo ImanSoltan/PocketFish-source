@@ -219,6 +219,7 @@ export const es: Messages = {
   'scan.rotate': 'Girar la foto',
   'scan.recognize': 'Reconocer',
   'scan.photoAlt': 'Foto para escanear',
+  'scan.cameraDenied': '{app} no tiene permiso para usar la cámara. Actívalo en los Ajustes del sistema, en {app}, o elige una foto.',
   'scan.noModels': 'Esta versión no incluye los modelos de reconocimiento: no forman parte del código fuente público. Todo lo demás funciona; para escanear diagramas, usa {app} del App Store.',
 
   'editor.pieces': 'Piezas',
